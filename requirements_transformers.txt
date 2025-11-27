@@ -1,0 +1,31 @@
+# Qwen3-VL-235B Transformers Service Dependencies
+# All dependencies for the Transformers-based inference service
+
+# Core ML Libraries
+transformers>=4.57.0     # Qwen3-VL support
+torch>=2.8.0             # PyTorch
+torchvision>=0.23.0      # Vision utilities
+torchaudio>=2.8.0        # Audio utilities
+accelerate>=1.12.0       # Multi-GPU loading
+flashinfer-python>=0.5.2 # Flash attention support
+
+# Qwen-specific
+qwen-vl-utils>=0.0.14    # Vision processing utilities
+
+# API Server
+fastapi>=0.122.0         # Web framework
+uvicorn>=0.38.0          # ASGI server
+pydantic>=2.12.0         # Data validation
+
+# Image/Media Processing
+pillow>=12.0.0           # Image handling
+requests>=2.32.0         # URL fetching
+
+# Optional but recommended
+flash-attn>=2.0.0        # Flash Attention 2 (if not already installed via flashinfer)
+
+# Notes:
+# - All dependencies are already installed in /home/naresh/venvs/qwen3-vl-service
+# - No additional pip install required
+# - This file is for documentation and future environment recreation
+

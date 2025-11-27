@@ -1,0 +1,25 @@
+# Qwen3-VL-235B vLLM Service Dependencies
+# All dependencies for the vLLM-based inference service
+
+# Core vLLM
+vllm==0.11.0             # Latest version with Qwen3-VL support
+
+# Qwen-specific utilities
+qwen-vl-utils==0.0.14    # Vision processing utilities (REQUIRED for vLLM 0.11.0+)
+
+# ML Framework
+torch>=2.8.0             # PyTorch
+torchvision>=0.23.0      # Vision utilities
+torchaudio>=2.8.0        # Audio utilities
+accelerate>=1.12.0       # Multi-GPU loading
+
+# Already installed but required by vLLM
+transformers>=4.57.0     # HuggingFace transformers
+
+# Notes:
+# - vLLM 0.11.0 has native Qwen3-VL support
+# - V0 engine removed, V1 is the only engine (auto-detected)
+# - qwen-vl-utils is REQUIRED for proper vision processing
+# - All other dependencies should already be installed from transformers setup
+# - This file documents the upgrade from vLLM 0.10.2 to 0.11.0
+
